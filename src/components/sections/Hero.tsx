@@ -303,7 +303,7 @@ export function Hero({ onOpenBooking, onOpenVideo }: HeroProps) {
 
       {/* ==================== MOBILE LAYOUT (below md) ==================== */}
       <div className="flex md:hidden flex-col flex-1 justify-between overflow-hidden">
-        <div className="px-4 pt-3 flex flex-col items-center text-center">
+        <div className="px-4 pt-24 pb-4 flex flex-col items-center text-center">
           <h1 className="font-serif-display text-[#1a3d1a] text-[36px] leading-[1.05] tracking-tight animate-text-reveal delay-200">
             Caring for Every Companion
           </h1>
@@ -389,20 +389,22 @@ export function Hero({ onOpenBooking, onOpenVideo }: HeroProps) {
         </div>
 
         {/* Bottom 3 Images */}
-        <div className="flex items-end w-full animate-photo-reveal delay-700">
-          <div className="flex-1">
-            <img src={IMAGES.bottomLeft} alt="Tortoise care" className="w-full h-auto block" />
-          </div>
-          <div className="flex-[1.265]">
-            <img
-              src={IMAGES.bottomCenter}
-              alt="Veterinarian holding pet"
-              className="w-full h-auto block"
-            />
-          </div>
-          <div className="flex-1">
-            <img src={IMAGES.bottomRight} alt="Bird care" className="w-full h-auto block" />
-          </div>
+        <div className="grid grid-cols-3 gap-2 px-4 pb-4 w-full animate-photo-reveal delay-700">
+          <img
+            src={IMAGES.bottomLeft}
+            alt="Tortoise care"
+            className="w-full h-36 object-cover object-center rounded-xl"
+          />
+          <img
+            src={IMAGES.bottomCenter}
+            alt="Veterinarian holding pet"
+            className="w-full h-36 object-cover object-top rounded-xl"
+          />
+          <img
+            src={IMAGES.bottomRight}
+            alt="Bird care"
+            className="w-full h-36 object-cover object-top rounded-xl"
+          />
         </div>
       </div>
     </main>
