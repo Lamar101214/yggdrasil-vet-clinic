@@ -14,7 +14,7 @@ import { ScrollReveal } from './components/ui/ScrollReveal';
 
 export default function App() {
   const [view, setView] = useState<'public' | 'admin'>(
-    window.location.pathname === '/admin' ? 'admin' : 'public'
+    window.location.pathname.startsWith('/admin') ? 'admin' : 'public'
   );
   const [isAdminLoggedIn, setIsAdminLoggedIn] = useState(false);
   const [bookingOpen, setBookingOpen] = useState(false);
@@ -47,7 +47,7 @@ export default function App() {
   return (
     <div className="min-h-screen bg-[#EFFDF0] text-gray-900">
       {/* Full-viewport Hero Block */}
-      <div className="h-screen flex flex-col overflow-hidden relative">
+      <div className="min-h-screen lg:h-screen flex flex-col lg:overflow-hidden relative">
         <Header onBookClick={() => openBooking('General Check-up')} />
         <Hero onOpenBooking={openBooking} onOpenVideo={() => setVideoOpen(true)} />
       </div>

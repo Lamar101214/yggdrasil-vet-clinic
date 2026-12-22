@@ -48,7 +48,7 @@ export function AdminLogin({ onLoginSuccess, onBackToSite }: AdminLoginProps) {
 
       <div className="w-full max-w-md bg-white rounded-3xl border border-[#1a3d1a]/10 shadow-xl p-8">
         <div className="flex flex-col items-center text-center mb-6">
-          <div className="w-[180px] h-[44px] mb-4">
+          <div className="flex items-center justify-center h-[48px] mb-4">
             <YggdrasilLogo className="h-full" />
           </div>
           <div className="inline-flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-widest bg-[#1a3d1a]/10 text-[#1a3d1a] px-3 py-1 rounded-full mb-2">
